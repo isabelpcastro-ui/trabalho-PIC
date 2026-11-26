@@ -39,7 +39,7 @@ Firmware desenvolvido para **ESP32-S3** que controla um robô autônomo de comba
 ---
 ## Esquemático
 
-<img width="1600" height="1064" alt="image" src="https://github.com/user-attachments/assets/dd2021b0-b96d-4275-b928-2cfa80b8ff2f" />
+<img width="1600" height="1064" alt="image" src="https://github.com/user-attachments/assets/19f8f389-97da-4d10-97c2-ff8bd2980123" />
 
 ---
 
