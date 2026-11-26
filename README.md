@@ -37,6 +37,11 @@ Firmware desenvolvido para **ESP32-S3** que controla um robô autônomo de comba
 | **Servomotor (Bico)** | `SERVO_PIN` | `GPIO 10` | PWM `50 Hz`, 14 bits (cortado após 600 ms parado) |
 
 ---
+## Esquemático
+
+<img width="1600" height="1064" alt="image" src="https://github.com/user-attachments/assets/dd2021b0-b96d-4275-b928-2cfa80b8ff2f" />
+
+---
 
 ## Configurações Principais (`codigo_robo.ino`)
 
